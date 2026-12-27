@@ -15,7 +15,7 @@
   },
   "tasks": {
     "dev": "deno run --watch ./src/main.ts",
-    "test:ci": "deno test -A --failfast"
+    "test:ci": "deno test -A --fail-fast"
   },
   "imports": {
     "@deno/dnt": "jsr:@deno/dnt@^0.41.3",
